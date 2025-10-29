@@ -1,0 +1,209 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f8f8f8;
+  display: flex;
+  justify-content: center;    
+  align-items: center;        
+  min-height: 100vh;           
+  margin: 0;                  
+}
+
+
+.bogo-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.option {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  position: relative;
+  background: #fff;
+  transition: all 0.3s ease;
+  /* overflow: hidden; */
+  cursor: pointer;
+}
+
+.option.expanded {
+  border-color: #FF6B82;
+  background: #FFF9FA;
+  transform: scale(1.02);
+}
+
+.option-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ff548c; /* Outer border (like your image) */
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+/* Selected state style */
+input[type="radio"]:checked {
+  border-color: #ff548c;
+  background-color: #fff; /* Keep background white */
+}
+
+/* Inner pink dot when checked */
+input[type="radio"]:checked::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: #ff548c;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.discount {
+  background: #FF6B82;
+  color: #fff;
+  font-size: 12px;
+  border-radius: 4px;
+  padding: 2px 6px;
+  margin-left: 5px;
+}
+
+.most-popular {
+  position: absolute;
+  top: -6px;
+  right: 3px;
+  background: #FF6B82;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.option-body {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.option.expanded .option-body {
+  max-height: 300px;
+  opacity: 1;
+  margin-top: 10px;
+  margin: 10px 0px 10px 30px;
+}
+
+.size-color {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+select {
+  padding: 4px;
+  margin: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  width: 66px;
+  height: 26px;
+}
+
+.free-delivery {
+  color: #FF6B82;
+  font-size: 14px;
+  margin: 14px 0px;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+}
+
+.total {
+  font-size: 14px;
+}
+
+.add-to-cart {
+  display: block;
+  background: #FF6B82;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-to-cart:hover {
+  background: #ff5270;
+}
+
+.powered {
+  text-align: end;
+  color: #999;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.size-color {
+  display: none;
+}
+
+.size-color.active {
+  display: block;
+}
+
+.size {
+  display: flex;
+  height: 38px;
+}
+
+.bogo-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+  gap: 10px;
+  text-align: center;
+  color: #FF6B82;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.bogo-header::before,
+.bogo-header::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #ccc; /* Line color */
+}
+
+.bogo-header span {
+  color: #ff5f7e; /* Pink color like the image */
+  font-weight: bold;
+  font-size: 20px;
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOGO Offer</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body>
+  <div class="bogo-container">
+    <div class="bogo-header">YAY! It’s BOGO</div>
+
+    <!-- 1 Unit -->
+    <div class="option expanded" data-price="10" id="opt1">
+      <div class="option-header">
+        <label>
+          <input type="radio" name="unit" value="1" checked>
+          <strong>1 Unit</strong> <span class="discount">10% Off</span><br>
+          <small style="margin-left: 25px;">Standard Price</small>
+        </label>
+        <div>
+          <strong>$10.00 USD</strong><br>
+          <span class="old-price">$24.00 USD</span>
+        </div>
+      </div>
+      <div class="option-body">
+        <div class="size-color" id="sizeColor1">
+          <div class="size">
+            <p style="margin-left: 28px">Size</p>
+            <p style="margin-left: 48px">Color</p>
+          </div>
+          <div>#1 
+            <select><option>S</option><option>M</option><option>L</option></select>
+            <select><option>Black</option><option>Red</option><option>Blue</option></select>
+          </div>
+          <div>#2 
+            <select><option>S</option><option>M</option><option>L</option></select>
+            <select><option>Black</option><option>Red</option><option>Blue</option></select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 Unit -->
+    <div class="option" data-price="18" id="opt2">
+      <span class="most-popular">MOST POPULAR</span>
+      <div class="option-header">
+        <label>
+          <input type="radio" name="unit" value="2">
+          <strong>2 Unit</strong> <span class="discount">20% Off</span>
+        </label>
+        <div>
+          <strong>$18.00 USD</strong><br>
+          <span class="old-price">$24.00 USD</span>
+        </div>
+      </div>
+
+      <div class="option-body">
+        <div class="size-color" id="sizeColor2">
+          <div class="size">
+            <p style="margin-left: 28px">Size</p>
+            <p style="margin-left: 48px">Color</p>
+          </div>
+          
+          <div>#1 
+            <select><option>S</option><option>M</option><option>L</option></select>
+            <select><option>Black</option><option>Red</option><option>Blue</option></select>
+          </div>
+          <div>#2 
+            <select><option>S</option><option>M</option><option>L</option></select>
+            <select><option>Black</option><option>Red</option><option>Blue</option></select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Unit -->
+    <div class="option" data-price="24" id="opt3">
+      <div class="option-header">
+        <label>
+          <input type="radio" name="unit" value="3">
+          <strong>3 Unit</strong> <span class="discount">30% Off</span>
+        </label>
+        <div>
+          <strong>$24.00 USD</strong><br>
+          <span class="old-price">$24.00 USD</span>
+        </div>
+      </div>
+      <div class="option-body">
+        <div class="size-color" id="sizeColor3">
+          <div class="size">
+            <p style="margin-left: 28px">Size</p>
+            <p style="margin-left: 48px">Color</p>
+          </div>
+          <div>#1 
+            <select><option>S</option><option>M</option><option>L</option></select>
+            <select><option>Black</option><option>Red</option><option>Blue</option></select>
+          </div>
+          <div>#2 
+            <select><option>S</option><option>M</option><option>L</option></select>
+            <select><option>Black</option><option>Red</option><option>Blue</option></select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="free-delivery">Free Delivery</p>
+      <p class="total">Total : $<span id="total">10.00</span> USD</p>
+    </div>
+    <div class="total"></div>
+
+    <button class="add-to-cart">+ Add to Cart</button>
+    <div class="powered">@ Powered by Pumper</div>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>
